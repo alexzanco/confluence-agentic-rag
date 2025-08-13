@@ -1,0 +1,49 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+*.egg-info/
+.eggs/
+.build/
+dist/
+build/
+
+# IDEs & editors
+.vscode/
+.idea/
+*.iml
+
+# Caches
+.cache/
+.huggingface/
+**/huggingface/hub/*/snapshots/*/blobs/
+**/huggingface/hub/*/snapshots/*/refs/
+**/huggingface/hub/*/snapshots/*/tmp/
+
+# Logs
+logs/
+*.log
+
+# Data
+datasets/*.cache
+
+# Streamlit
+.streamlit/
+
+# Misc
+*.swp
+*.swo
